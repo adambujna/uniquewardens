@@ -14,6 +14,6 @@ public final class AncientCityLookup {
         var ancientCity = structureRegistry.getOrThrow(BuiltinStructures.ANCIENT_CITY);
         var start = level.structureManager().getStructureAt(pos, ancientCity.value());
 
-        return start.isValid() ? start.getBoundingBox().getCenter() : null;
+        return start != null ? start.getBoundingBox().getCenter() : null;
     }
 }

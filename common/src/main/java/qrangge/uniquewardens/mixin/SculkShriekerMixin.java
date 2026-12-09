@@ -108,7 +108,7 @@ public class SculkShriekerMixin {
         var ancientCity = structureRegistry.getOrThrow(BuiltinStructures.ANCIENT_CITY);
         var start = level.structureManager().getStructureAt(pos, ancientCity.value());
 
-        if (start.isValid()) {
+        if (start != null) {
             this.uniquewardens$cachedCityCenter = start.getBoundingBox().getCenter();
         } else {
             // Fallback: shrieker is "wild" = find the nearest Ancient City within 100 chunks.
@@ -141,7 +141,7 @@ public class SculkShriekerMixin {
                 LevelChunk chunk = level.getChunkSource().getChunkNow(origin.x() + dx, origin.z() + dz);
                 if (chunk == null) continue;
                 StructureStart cityStart = chunk.getAllStarts().get(structure);
-                if (cityStart != null && cityStart.isValid()) {
+                if (cityStart != null) {
                     return cityStart.getBoundingBox().getCenter();
                 }
             }

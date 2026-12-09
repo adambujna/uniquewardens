@@ -6,9 +6,10 @@
 
 <h1 align="center">Unique Wardens Mod</h1>
 
-![Minecraft](https://img.shields.io/badge/Minecraft-26.3-3DCBE8)
-![Loaders](https://img.shields.io/badge/Loaders-Fabric%20%7C%20NeoForge-6b6b35)
-![License](https://img.shields.io/badge/License-CC0--1.0-lightgrey)
+![Minecraft](https://img.shields.io/badge/Minecraft-26.4-62B04A)
+![Fabric](https://img.shields.io/badge/Supports-Fabric-DBD0B4)
+![NeoForge](https://img.shields.io/badge/Supports-NeoForge-D7742F)
+![License](https://img.shields.io/badge/License-CC0--1.0-38342A)
 
 The purpose of this mod is to make the Warden feel more unique and make fighting it more rewarding.
 Each Ancient city can only have one Warden.
@@ -58,7 +59,7 @@ Breaking/modifying any part of the structure before the spawn finishes will canc
 ## Compatible with
 
 This mod is compatible with:
-- Minecraft 26.3
+- Minecraft 26.4
 - Fabric (requires [Fabric API](https://modrinth.com/mod/fabric-api))
 - NeoForge
 
