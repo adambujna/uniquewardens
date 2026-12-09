@@ -8,17 +8,14 @@
           "type": "minecraft:item",
           "name": "minecraft:experience_bottle",
           "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 4,
-                "max": 32
-              },
-              "conditions": []
-            }
-          ]
+          "modifier": {
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 4,
+              "max": 32
+            },
+            "type": "minecraft:set_count"
+          }
         }
       ]
     },
@@ -33,27 +30,23 @@
           "type": "minecraft:item",
           "name": "minecraft:enchanted_golden_apple",
           "weight": 20,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 3
-              }
-            }
-          ]
+          "modifier": {
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 2,
+              "max": 3
+            },
+            "type": "minecraft:set_count"
+          }
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:enchanted_golden_apple",
           "weight": 75,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": 1
-            }
-          ]
+          "modifier": {
+            "count": 1,
+            "type": "minecraft:set_count"
+          }
         }
       ],
       "rolls": 1
@@ -65,20 +58,20 @@
           "type": "minecraft:item",
           "name": "minecraft:diamond_leggings",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_damage",
               "damage": {
                 "type": "minecraft:uniform",
                 "min": 0.5,
                 "max": 0.99
-              }
+              },
+              "type": "minecraft:set_damage"
             },
             {
-              "function": "minecraft:set_enchantments",
               "enchantments": {
                 "minecraft:swift_sneak": 5
-              }
+              },
+              "type": "minecraft:set_enchantments"
             }
           ]
         },
@@ -86,34 +79,31 @@
           "type": "minecraft:item",
           "name": "minecraft:diamond_leggings",
           "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_enchantments",
-              "enchantments": {
-                "minecraft:swift_sneak": 5
-              }
-            }
-          ]
+          "modifier": {
+            "enchantments": {
+              "minecraft:swift_sneak": 5
+            },
+            "type": "minecraft:set_enchantments"
+          }
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:diamond_leggings",
           "weight": 14,
-          "conditions": [],
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_damage",
               "damage": {
                 "type": "minecraft:uniform",
                 "min": 0.5,
                 "max": 0.99
-              }
+              },
+              "type": "minecraft:set_damage"
             },
             {
-              "function": "minecraft:set_enchantments",
               "enchantments": {
                 "minecraft:swift_sneak": 4
-              }
+              },
+              "type": "minecraft:set_enchantments"
             }
           ]
         },
@@ -121,15 +111,12 @@
           "type": "minecraft:item",
           "name": "minecraft:diamond_leggings",
           "weight": 9,
-          "conditions": [],
-          "functions": [
-            {
-              "function": "minecraft:set_enchantments",
-              "enchantments": {
-                "minecraft:swift_sneak": 4
-              }
-            }
-          ]
+          "modifier": {
+            "enchantments": {
+              "minecraft:swift_sneak": 4
+            },
+            "type": "minecraft:set_enchantments"
+          }
         },
         {
           "type": "minecraft:item",
